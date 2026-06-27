@@ -1,0 +1,89 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="Affine.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Affine_Decryption.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Affine_Encryption.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Autokey.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Autokey_Decryption.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Autokey_Encryption.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Caesar.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Caesar_Decrypte.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Caesar_Encrypte.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Collection.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Hill.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Hill_Decryption.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Hill_Decryption1.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Hill_Encryption.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Mono.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Mono_Decrypte.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Mono_Decryption.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Mono_Encryption.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Playfair.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Playfair_Decrypte.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Playfair_Encrypte.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Taijitu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Taijitu_Decryption.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Taijitu_Encryption.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Vigenere.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Vigenere_Decryption.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Vigenere_Encryption.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>

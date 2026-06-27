@@ -1,0 +1,936 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\College\\VS\\InfoCollection\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|d:\\college\\vs\\infocollection\\infocollection\\affine_encryption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|solutionrelative:infocollection\\affine_encryption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|D:\\College\\VS\\InfoCollection\\infocollection\\affine_encryption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|solutionrelative:infocollection\\affine_encryption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|D:\\College\\VS\\InfoCollection\\infocollection\\affine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|solutionrelative:infocollection\\affine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|d:\\college\\vs\\infocollection\\infocollection\\affine.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|solutionrelative:infocollection\\affine.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|d:\\college\\vs\\infocollection\\infocollection\\affine.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|solutionrelative:infocollection\\affine.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|d:\\college\\vs\\infocollection\\infocollection\\affine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|solutionrelative:infocollection\\affine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|d:\\college\\vs\\infocollection\\infocollection\\playfair_encrypte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|solutionrelative:infocollection\\playfair_encrypte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|D:\\College\\VS\\InfoCollection\\infocollection\\vigenere.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|solutionrelative:infocollection\\vigenere.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|d:\\college\\vs\\infocollection\\infocollection\\vigenere.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|solutionrelative:infocollection\\vigenere.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|D:\\College\\VS\\InfoCollection\\infocollection\\playfair_encrypte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|solutionrelative:infocollection\\playfair_encrypte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|d:\\college\\vs\\infocollection\\infocollection\\playfair_decrypte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|solutionrelative:infocollection\\playfair_decrypte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|D:\\College\\VS\\InfoCollection\\infocollection\\playfair.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|solutionrelative:infocollection\\playfair.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|d:\\college\\vs\\infocollection\\infocollection\\mono_encryption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|solutionrelative:infocollection\\mono_encryption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|D:\\College\\VS\\InfoCollection\\infocollection\\mono_encryption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|solutionrelative:infocollection\\mono_encryption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|d:\\college\\vs\\infocollection\\infocollection\\mono_decrypte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|solutionrelative:infocollection\\mono_decrypte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|D:\\College\\VS\\InfoCollection\\infocollection\\mono.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|solutionrelative:infocollection\\mono.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|d:\\college\\vs\\infocollection\\infocollection\\mono.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|solutionrelative:infocollection\\mono.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|D:\\College\\VS\\InfoCollection\\infocollection\\mono_decrypte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|solutionrelative:infocollection\\mono_decrypte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|d:\\college\\vs\\infocollection\\infocollection\\caesar_encrypte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|solutionrelative:infocollection\\caesar_encrypte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|D:\\College\\VS\\InfoCollection\\infocollection\\caesar_encrypte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|solutionrelative:infocollection\\caesar_encrypte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|d:\\college\\vs\\infocollection\\infocollection\\hill_encryption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|solutionrelative:infocollection\\hill_encryption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|d:\\college\\vs\\infocollection\\infocollection\\taijitu_decryption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|solutionrelative:infocollection\\taijitu_decryption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|d:\\college\\vs\\infocollection\\infocollection\\taijitu_encryption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|solutionrelative:infocollection\\taijitu_encryption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|D:\\College\\VS\\InfoCollection\\infocollection\\taijitu_decryption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|solutionrelative:infocollection\\taijitu_decryption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|d:\\college\\vs\\infocollection\\infocollection\\taijitu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|solutionrelative:infocollection\\taijitu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|D:\\College\\VS\\InfoCollection\\infocollection\\taijitu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|solutionrelative:infocollection\\taijitu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|D:\\College\\VS\\InfoCollection\\infocollection\\taijitu_encryption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|solutionrelative:infocollection\\taijitu_encryption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|d:\\college\\vs\\infocollection\\infocollection\\collection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|solutionrelative:infocollection\\collection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|D:\\College\\VS\\InfoCollection\\infocollection\\collection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|solutionrelative:infocollection\\collection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|D:\\College\\VS\\InfoCollection\\infocollection\\vigenere_encryption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|solutionrelative:infocollection\\vigenere_encryption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|d:\\college\\vs\\infocollection\\infocollection\\vigenere_encryption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|solutionrelative:infocollection\\vigenere_encryption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|D:\\College\\VS\\InfoCollection\\infocollection\\playfair_decrypte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|solutionrelative:infocollection\\playfair_decrypte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|D:\\College\\VS\\InfoCollection\\infocollection\\vigenere_decryption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|solutionrelative:infocollection\\vigenere_decryption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|d:\\college\\vs\\infocollection\\infocollection\\vigenere_decryption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|solutionrelative:infocollection\\vigenere_decryption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|d:\\college\\vs\\infocollection\\infocollection\\hill_decryption1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|solutionrelative:infocollection\\hill_decryption1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|d:\\college\\vs\\infocollection\\infocollection\\hill.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|solutionrelative:infocollection\\hill.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|D:\\College\\VS\\InfoCollection\\infocollection\\caesar_decrypte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|solutionrelative:infocollection\\caesar_decrypte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|d:\\college\\vs\\infocollection\\infocollection\\caesar_decrypte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|solutionrelative:infocollection\\caesar_decrypte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|d:\\college\\vs\\infocollection\\infocollection\\caesar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|solutionrelative:infocollection\\caesar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|D:\\College\\VS\\InfoCollection\\infocollection\\autokey_decryption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|solutionrelative:infocollection\\autokey_decryption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|d:\\college\\vs\\infocollection\\infocollection\\autokey_decryption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|solutionrelative:infocollection\\autokey_decryption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|d:\\college\\vs\\infocollection\\infocollection\\autokey_encryption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|solutionrelative:infocollection\\autokey_encryption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|d:\\college\\vs\\infocollection\\infocollection\\autokey.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|solutionrelative:infocollection\\autokey.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|d:\\college\\vs\\infocollection\\infocollection\\affine_decryption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|solutionrelative:infocollection\\affine_decryption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|D:\\College\\VS\\InfoCollection\\infocollection\\affine_decryption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|solutionrelative:infocollection\\affine_decryption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|D:\\College\\VS\\InfoCollection\\infocollection\\autokey_encryption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|solutionrelative:infocollection\\autokey_encryption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|d:\\college\\vs\\infocollection\\infocollection\\playfair.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|solutionrelative:infocollection\\playfair.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|D:\\College\\VS\\InfoCollection\\infocollection\\hill.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|solutionrelative:infocollection\\hill.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|D:\\College\\VS\\InfoCollection\\infocollection\\hill_encryption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|solutionrelative:infocollection\\hill_encryption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|D:\\College\\VS\\InfoCollection\\infocollection\\hill_decryption1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|solutionrelative:infocollection\\hill_decryption1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|d:\\college\\vs\\infocollection\\infocollection\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|solutionrelative:infocollection\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|D:\\College\\VS\\InfoCollection\\infocollection\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|solutionrelative:infocollection\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|D:\\College\\VS\\InfoCollection\\infocollection\\autokey.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|solutionrelative:infocollection\\autokey.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|D:\\College\\VS\\InfoCollection\\infocollection\\caesar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C66226F5-E6D1-47B9-BFE4-8FBE0F87D22B}|InfoCollection\\InfoCollection.csproj|solutionrelative:infocollection\\caesar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 212,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 15,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Form1.cs",
+              "RelativeDocumentMoniker": "InfoCollection\\Form1.cs",
+              "ToolTip": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Form1.cs",
+              "RelativeToolTip": "InfoCollection\\Form1.cs",
+              "ViewState": "AgIAAGIAAAAAAAAAAAAcwNwAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T11:25:34.068Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Form1.cs",
+              "RelativeDocumentMoniker": "InfoCollection\\Form1.cs",
+              "ToolTip": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Form1.cs [Design]",
+              "RelativeToolTip": "InfoCollection\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T11:09:24.135Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Caesar_Decrypte.cs",
+              "DocumentMoniker": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Caesar_Decrypte.cs",
+              "RelativeDocumentMoniker": "InfoCollection\\Caesar_Decrypte.cs",
+              "ToolTip": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Caesar_Decrypte.cs",
+              "RelativeToolTip": "InfoCollection\\Caesar_Decrypte.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAmwDEAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T01:12:41.671Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Caesar_Decrypte.cs [Design]",
+              "DocumentMoniker": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Caesar_Decrypte.cs",
+              "RelativeDocumentMoniker": "InfoCollection\\Caesar_Decrypte.cs",
+              "ToolTip": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Caesar_Decrypte.cs [Design]",
+              "RelativeToolTip": "InfoCollection\\Caesar_Decrypte.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T01:10:51.205Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Caesar_Encrypte.cs [Design]",
+              "DocumentMoniker": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Caesar_Encrypte.cs",
+              "RelativeDocumentMoniker": "InfoCollection\\Caesar_Encrypte.cs",
+              "ToolTip": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Caesar_Encrypte.cs [Design]",
+              "RelativeToolTip": "InfoCollection\\Caesar_Encrypte.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T00:17:37.033Z",
+              "IsPinned": true,
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Caesar_Encrypte.cs",
+              "DocumentMoniker": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Caesar_Encrypte.cs",
+              "RelativeDocumentMoniker": "InfoCollection\\Caesar_Encrypte.cs",
+              "ToolTip": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Caesar_Encrypte.cs",
+              "RelativeToolTip": "InfoCollection\\Caesar_Encrypte.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAgwC8AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T00:17:50.667Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Caesar.cs",
+              "DocumentMoniker": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Caesar.cs",
+              "RelativeDocumentMoniker": "InfoCollection\\Caesar.cs",
+              "ToolTip": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Caesar.cs",
+              "RelativeToolTip": "InfoCollection\\Caesar.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAowDIAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T00:31:35.516Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "Caesar.cs [Design]",
+              "DocumentMoniker": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Caesar.cs",
+              "RelativeDocumentMoniker": "InfoCollection\\Caesar.cs",
+              "ToolTip": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Caesar.cs [Design]",
+              "RelativeToolTip": "InfoCollection\\Caesar.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T23:51:06.448Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Playfair_Decrypte.cs",
+              "DocumentMoniker": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Playfair_Decrypte.cs",
+              "RelativeDocumentMoniker": "InfoCollection\\Playfair_Decrypte.cs",
+              "ToolTip": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Playfair_Decrypte.cs",
+              "RelativeToolTip": "InfoCollection\\Playfair_Decrypte.cs",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAAAJkAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T12:33:17.66Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Playfair_Decrypte.cs [Design]",
+              "DocumentMoniker": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Playfair_Decrypte.cs",
+              "RelativeDocumentMoniker": "InfoCollection\\Playfair_Decrypte.cs",
+              "ToolTip": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Playfair_Decrypte.cs [Design]",
+              "RelativeToolTip": "InfoCollection\\Playfair_Decrypte.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T12:12:21.203Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Playfair_Encrypte.cs",
+              "DocumentMoniker": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Playfair_Encrypte.cs",
+              "RelativeDocumentMoniker": "InfoCollection\\Playfair_Encrypte.cs",
+              "ToolTip": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Playfair_Encrypte.cs",
+              "RelativeToolTip": "InfoCollection\\Playfair_Encrypte.cs",
+              "ViewState": "AgIAAL4AAAAAAAAAAAAuwM0AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T12:16:00.229Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Playfair_Encrypte.cs [Design]",
+              "DocumentMoniker": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Playfair_Encrypte.cs",
+              "RelativeDocumentMoniker": "InfoCollection\\Playfair_Encrypte.cs",
+              "ToolTip": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Playfair_Encrypte.cs [Design]",
+              "RelativeToolTip": "InfoCollection\\Playfair_Encrypte.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T12:13:04.582Z",
+              "IsPinned": true,
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Playfair.cs [Design]",
+              "DocumentMoniker": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Playfair.cs",
+              "RelativeDocumentMoniker": "InfoCollection\\Playfair.cs",
+              "ToolTip": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Playfair.cs [Design]",
+              "RelativeToolTip": "InfoCollection\\Playfair.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T12:00:09.89Z",
+              "IsPinned": true,
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "Affine_Decryption.cs",
+              "DocumentMoniker": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Affine_Decryption.cs",
+              "RelativeDocumentMoniker": "InfoCollection\\Affine_Decryption.cs",
+              "ToolTip": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Affine_Decryption.cs",
+              "RelativeToolTip": "InfoCollection\\Affine_Decryption.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAgwEIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T14:46:05.499Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Affine_Decryption.cs [Design]",
+              "DocumentMoniker": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Affine_Decryption.cs",
+              "RelativeDocumentMoniker": "InfoCollection\\Affine_Decryption.cs",
+              "ToolTip": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Affine_Decryption.cs [Design]",
+              "RelativeToolTip": "InfoCollection\\Affine_Decryption.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T14:30:32.526Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Affine_Encryption.cs",
+              "DocumentMoniker": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Affine_Encryption.cs",
+              "RelativeDocumentMoniker": "InfoCollection\\Affine_Encryption.cs",
+              "ToolTip": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Affine_Encryption.cs",
+              "RelativeToolTip": "InfoCollection\\Affine_Encryption.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAgwBwAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T14:24:21.212Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Affine_Encryption.cs [Design]",
+              "DocumentMoniker": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Affine_Encryption.cs",
+              "RelativeDocumentMoniker": "InfoCollection\\Affine_Encryption.cs",
+              "ToolTip": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Affine_Encryption.cs [Design]",
+              "RelativeToolTip": "InfoCollection\\Affine_Encryption.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T14:19:35.877Z",
+              "IsPinned": true,
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "Playfair.cs",
+              "DocumentMoniker": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Playfair.cs",
+              "RelativeDocumentMoniker": "InfoCollection\\Playfair.cs",
+              "ToolTip": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Playfair.cs",
+              "RelativeToolTip": "InfoCollection\\Playfair.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAzwDAAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T12:04:20.214Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Affine.cs",
+              "DocumentMoniker": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Affine.cs",
+              "RelativeDocumentMoniker": "InfoCollection\\Affine.cs",
+              "ToolTip": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Affine.cs",
+              "RelativeToolTip": "InfoCollection\\Affine.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T14:14:00.507Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Affine.cs [Design]",
+              "DocumentMoniker": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Affine.cs",
+              "RelativeDocumentMoniker": "InfoCollection\\Affine.cs",
+              "ToolTip": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Affine.cs [Design]",
+              "RelativeToolTip": "InfoCollection\\Affine.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T14:13:02.349Z",
+              "IsPinned": true,
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Vigenere_Decryption.cs",
+              "DocumentMoniker": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Vigenere_Decryption.cs",
+              "RelativeDocumentMoniker": "InfoCollection\\Vigenere_Decryption.cs",
+              "ToolTip": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Vigenere_Decryption.cs",
+              "RelativeToolTip": "InfoCollection\\Vigenere_Decryption.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAgwD4AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T17:28:27.392Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Vigenere_Decryption.cs [Design]",
+              "DocumentMoniker": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Vigenere_Decryption.cs",
+              "RelativeDocumentMoniker": "InfoCollection\\Vigenere_Decryption.cs",
+              "ToolTip": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Vigenere_Decryption.cs [Design]",
+              "RelativeToolTip": "InfoCollection\\Vigenere_Decryption.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T16:17:23.226Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Vigenere_Encryption.cs",
+              "DocumentMoniker": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Vigenere_Encryption.cs",
+              "RelativeDocumentMoniker": "InfoCollection\\Vigenere_Encryption.cs",
+              "ToolTip": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Vigenere_Encryption.cs",
+              "RelativeToolTip": "InfoCollection\\Vigenere_Encryption.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAAADgAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T16:19:56.614Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Mono.cs [Design]",
+              "DocumentMoniker": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Mono.cs",
+              "RelativeDocumentMoniker": "InfoCollection\\Mono.cs",
+              "ToolTip": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Mono.cs [Design]",
+              "RelativeToolTip": "InfoCollection\\Mono.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T20:48:38.802Z",
+              "IsPinned": true,
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Mono.cs",
+              "DocumentMoniker": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Mono.cs",
+              "RelativeDocumentMoniker": "InfoCollection\\Mono.cs",
+              "ToolTip": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Mono.cs",
+              "RelativeToolTip": "InfoCollection\\Mono.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T20:49:30.932Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Mono_Decrypte.cs [Design]",
+              "DocumentMoniker": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Mono_Decrypte.cs",
+              "RelativeDocumentMoniker": "InfoCollection\\Mono_Decrypte.cs",
+              "ToolTip": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Mono_Decrypte.cs [Design]",
+              "RelativeToolTip": "InfoCollection\\Mono_Decrypte.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T22:17:29.722Z",
+              "IsPinned": true,
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Mono_Encryption.cs [Design]",
+              "DocumentMoniker": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Mono_Encryption.cs",
+              "RelativeDocumentMoniker": "InfoCollection\\Mono_Encryption.cs",
+              "ToolTip": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Mono_Encryption.cs [Design]",
+              "RelativeToolTip": "InfoCollection\\Mono_Encryption.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T20:55:20.814Z",
+              "IsPinned": true,
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Mono_Encryption.cs",
+              "DocumentMoniker": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Mono_Encryption.cs",
+              "RelativeDocumentMoniker": "InfoCollection\\Mono_Encryption.cs",
+              "ToolTip": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Mono_Encryption.cs",
+              "RelativeToolTip": "InfoCollection\\Mono_Encryption.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAQwFEAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T21:02:43.145Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Mono_Decrypte.cs",
+              "DocumentMoniker": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Mono_Decrypte.cs",
+              "RelativeDocumentMoniker": "InfoCollection\\Mono_Decrypte.cs",
+              "ToolTip": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Mono_Decrypte.cs",
+              "RelativeToolTip": "InfoCollection\\Mono_Decrypte.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAABsAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T22:17:56.352Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Vigenere.cs",
+              "DocumentMoniker": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Vigenere.cs",
+              "RelativeDocumentMoniker": "InfoCollection\\Vigenere.cs",
+              "ToolTip": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Vigenere.cs",
+              "RelativeToolTip": "InfoCollection\\Vigenere.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwCcAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T16:11:18.011Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Vigenere.cs [Design]",
+              "DocumentMoniker": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Vigenere.cs",
+              "RelativeDocumentMoniker": "InfoCollection\\Vigenere.cs",
+              "ToolTip": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Vigenere.cs [Design]",
+              "RelativeToolTip": "InfoCollection\\Vigenere.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T16:04:20.175Z",
+              "IsPinned": true,
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Vigenere_Encryption.cs [Design]",
+              "DocumentMoniker": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Vigenere_Encryption.cs",
+              "RelativeDocumentMoniker": "InfoCollection\\Vigenere_Encryption.cs",
+              "ToolTip": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Vigenere_Encryption.cs [Design]",
+              "RelativeToolTip": "InfoCollection\\Vigenere_Encryption.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T16:16:36.196Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "Hill.cs [Design]",
+              "DocumentMoniker": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Hill.cs",
+              "RelativeDocumentMoniker": "InfoCollection\\Hill.cs",
+              "ToolTip": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Hill.cs [Design]",
+              "RelativeToolTip": "InfoCollection\\Hill.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T13:53:11.303Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Hill.cs",
+              "DocumentMoniker": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Hill.cs",
+              "RelativeDocumentMoniker": "InfoCollection\\Hill.cs",
+              "ToolTip": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Hill.cs",
+              "RelativeToolTip": "InfoCollection\\Hill.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAgwFoAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T13:54:13.925Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Hill_Decryption1.cs",
+              "DocumentMoniker": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Hill_Decryption1.cs",
+              "RelativeDocumentMoniker": "InfoCollection\\Hill_Decryption1.cs",
+              "ToolTip": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Hill_Decryption1.cs",
+              "RelativeToolTip": "InfoCollection\\Hill_Decryption1.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAgwD4AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T16:31:49.453Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "Hill_Decryption1.cs [Design]",
+              "DocumentMoniker": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Hill_Decryption1.cs",
+              "RelativeDocumentMoniker": "InfoCollection\\Hill_Decryption1.cs",
+              "ToolTip": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Hill_Decryption1.cs [Design]",
+              "RelativeToolTip": "InfoCollection\\Hill_Decryption1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T16:30:47.821Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Hill_Encryption.cs",
+              "DocumentMoniker": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Hill_Encryption.cs",
+              "RelativeDocumentMoniker": "InfoCollection\\Hill_Encryption.cs",
+              "ToolTip": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Hill_Encryption.cs",
+              "RelativeToolTip": "InfoCollection\\Hill_Encryption.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAAwCgAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T14:06:17.565Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "Hill_Encryption.cs [Design]",
+              "DocumentMoniker": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Hill_Encryption.cs",
+              "RelativeDocumentMoniker": "InfoCollection\\Hill_Encryption.cs",
+              "ToolTip": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Hill_Encryption.cs [Design]",
+              "RelativeToolTip": "InfoCollection\\Hill_Encryption.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T13:54:56.825Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Autokey.cs",
+              "DocumentMoniker": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Autokey.cs",
+              "RelativeDocumentMoniker": "InfoCollection\\Autokey.cs",
+              "ToolTip": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Autokey.cs",
+              "RelativeToolTip": "InfoCollection\\Autokey.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAawCkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T18:06:29.962Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "Autokey.cs [Design]",
+              "DocumentMoniker": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Autokey.cs",
+              "RelativeDocumentMoniker": "InfoCollection\\Autokey.cs",
+              "ToolTip": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Autokey.cs [Design]",
+              "RelativeToolTip": "InfoCollection\\Autokey.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T18:06:13.801Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Autokey_Decryption.cs",
+              "DocumentMoniker": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Autokey_Decryption.cs",
+              "RelativeDocumentMoniker": "InfoCollection\\Autokey_Decryption.cs",
+              "ToolTip": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Autokey_Decryption.cs",
+              "RelativeToolTip": "InfoCollection\\Autokey_Decryption.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAAwCUAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T19:13:57.201Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Autokey_Decryption.cs [Design]",
+              "DocumentMoniker": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Autokey_Decryption.cs",
+              "RelativeDocumentMoniker": "InfoCollection\\Autokey_Decryption.cs",
+              "ToolTip": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Autokey_Decryption.cs [Design]",
+              "RelativeToolTip": "InfoCollection\\Autokey_Decryption.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T19:09:12.861Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Autokey_Encryption.cs",
+              "DocumentMoniker": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Autokey_Encryption.cs",
+              "RelativeDocumentMoniker": "InfoCollection\\Autokey_Encryption.cs",
+              "ToolTip": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Autokey_Encryption.cs",
+              "RelativeToolTip": "InfoCollection\\Autokey_Encryption.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAuwBoAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T18:08:14.845Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Autokey_Encryption.cs [Design]",
+              "DocumentMoniker": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Autokey_Encryption.cs",
+              "RelativeDocumentMoniker": "InfoCollection\\Autokey_Encryption.cs",
+              "ToolTip": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Autokey_Encryption.cs [Design]",
+              "RelativeToolTip": "InfoCollection\\Autokey_Encryption.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T18:07:29.579Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Affine.resx",
+              "DocumentMoniker": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Affine.resx",
+              "RelativeDocumentMoniker": "InfoCollection\\Affine.resx",
+              "ToolTip": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Affine.resx",
+              "RelativeToolTip": "InfoCollection\\Affine.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-12-24T11:22:55.875Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Affine.Designer.cs",
+              "DocumentMoniker": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Affine.Designer.cs",
+              "RelativeDocumentMoniker": "InfoCollection\\Affine.Designer.cs",
+              "ToolTip": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Affine.Designer.cs",
+              "RelativeToolTip": "InfoCollection\\Affine.Designer.cs",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAYwBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T11:22:19.668Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Taijitu_Decryption.cs",
+              "DocumentMoniker": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Taijitu_Decryption.cs",
+              "RelativeDocumentMoniker": "InfoCollection\\Taijitu_Decryption.cs",
+              "ToolTip": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Taijitu_Decryption.cs",
+              "RelativeToolTip": "InfoCollection\\Taijitu_Decryption.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAIAwwCYAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T20:43:17.422Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Taijitu_Decryption.cs [Design]",
+              "DocumentMoniker": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Taijitu_Decryption.cs",
+              "RelativeDocumentMoniker": "InfoCollection\\Taijitu_Decryption.cs",
+              "ToolTip": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Taijitu_Decryption.cs [Design]",
+              "RelativeToolTip": "InfoCollection\\Taijitu_Decryption.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T20:40:44.432Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Taijitu_Encryption.cs",
+              "DocumentMoniker": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Taijitu_Encryption.cs",
+              "RelativeDocumentMoniker": "InfoCollection\\Taijitu_Encryption.cs",
+              "ToolTip": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Taijitu_Encryption.cs",
+              "RelativeToolTip": "InfoCollection\\Taijitu_Encryption.cs",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAAAGUAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T20:12:35.003Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Taijitu_Encryption.cs [Design]",
+              "DocumentMoniker": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Taijitu_Encryption.cs",
+              "RelativeDocumentMoniker": "InfoCollection\\Taijitu_Encryption.cs",
+              "ToolTip": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Taijitu_Encryption.cs [Design]",
+              "RelativeToolTip": "InfoCollection\\Taijitu_Encryption.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T20:11:31.306Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Taijitu.cs",
+              "DocumentMoniker": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Taijitu.cs",
+              "RelativeDocumentMoniker": "InfoCollection\\Taijitu.cs",
+              "ToolTip": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Taijitu.cs",
+              "RelativeToolTip": "InfoCollection\\Taijitu.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAhwBsAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T20:10:55.284Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Taijitu.cs [Design]",
+              "DocumentMoniker": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Taijitu.cs",
+              "RelativeDocumentMoniker": "InfoCollection\\Taijitu.cs",
+              "ToolTip": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Taijitu.cs [Design]",
+              "RelativeToolTip": "InfoCollection\\Taijitu.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T20:09:29.94Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Collection.cs",
+              "DocumentMoniker": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Collection.cs",
+              "RelativeDocumentMoniker": "InfoCollection\\Collection.cs",
+              "ToolTip": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Collection.cs",
+              "RelativeToolTip": "InfoCollection\\Collection.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAIA5wE4AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T02:11:47.105Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Collection.cs [Design]",
+              "DocumentMoniker": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Collection.cs",
+              "RelativeDocumentMoniker": "InfoCollection\\Collection.cs",
+              "ToolTip": "D:\\College\\VS\\InfoCollection\\InfoCollection\\Collection.cs [Design]",
+              "RelativeToolTip": "InfoCollection\\Collection.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T02:10:59.908Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
